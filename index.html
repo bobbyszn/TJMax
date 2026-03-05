@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TJ Maxx Spring Gift Card</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#f4f4f4;
+display:flex;
+justify-content:center;
+}
+
+.container{
+width:100%;
+max-width:480px;
+background:#fff;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+.top-bar{
+background:#1e5fa8;
+color:#fff;
+text-align:center;
+padding:14px;
+font-weight:600;
+font-size:14px;
+}
+
+.logo{
+text-align:center;
+padding:30px 20px 15px;
+}
+
+.main-logo {
+  max-width: 220px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.headline{
+text-align:center;
+padding:10px 20px 20px;
+}
+
+.headline h2{
+color:#e11d2e;
+font-size:26px;
+font-weight:700;
+line-height:1.3;
+}
+
+.card{
+background:#f7f7f7;
+margin:0 20px 20px;
+border-radius:12px;
+padding:20px;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h3{
+font-weight:700;
+margin-bottom:15px;
+font-size:18px;
+}
+
+.step{
+background:#e9e9e9;
+padding:14px;
+border-radius:8px;
+margin-bottom:12px;
+font-size:14px;
+}
+
+.cta{
+margin:10px 20px 20px;
+}
+
+.cta a{
+display:block;
+text-decoration:none;
+}
+
+.cta button{
+width:100%;
+padding:18px;
+border:none;
+border-radius:40px;
+background:#e11d2e;
+color:#fff;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+transition:0.2s ease;
+box-shadow: 0 4px 15px rgba(225, 29, 46, 0.3);
+}
+
+.cta button:active{
+transform: scale(0.98);
+}
+
+.faq{
+background:#f7f7f7;
+margin:0 20px 20px;
+border-radius:12px;
+padding:20px;
+}
+
+.faq h3{
+font-weight:700;
+margin-bottom:15px;
+font-size:18px;
+}
+
+.faq-item{
+padding:14px 0;
+border-bottom:1px solid #ddd;
+display:flex;
+justify-content:space-between;
+font-size:14px;
+}
+
+.faq-item:last-child{
+border-bottom:none;
+}
+
+.plus{
+color:#e11d2e;
+font-weight:bold;
+}
+
+.footer{
+background:#1e5fa8;
+color:#fff;
+font-size:11px;
+text-align:center;
+padding:20px;
+margin-top:auto;
+}
+
+.footer a{
+color:#fff;
+text-decoration:underline;
+margin:0 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top-bar">
+Your session ends in <span id="timer">04:45</span>
+</div>
+
+<div class="logo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/TJ_Maxx_logo.svg/1200px-TJ_Maxx_logo.svg.png" alt="TJ Maxx" class="main-logo">
+</div>
+
+<div class="headline">
+<h2>Get a $750 TJ Maxx Gift Card<br>This Spring!</h2>
+</div>
+
+<div class="card">
+<h3>Follow These Steps →</h3>
+
+<div class="step">
+1. Tap "Start Here" to begin.
+</div>
+
+<div class="step">
+2. Enter your email and basic info.
+</div>
+
+<div class="step">
+3. Complete 3–5 deals shown in your dashboard.
+</div>
+
+<div class="step">
+4. Verify and claim your $750 gift card.
+</div>
+
+</div>
+
+<div class="cta">
+<a href="https://rdr.gtrx.org/aff_c?offer_id=2914&aff_id=2780">
+<button>START HERE →</button>
+</a>
+</div>
+
+<div class="faq">
+<h3>FAQs →</h3>
+
+<div class="faq-item">
+<span>How long does it take to get rewards?</span>
+<span class="plus">+</span>
+</div>
+
+<div class="faq-item">
+<span>Do I need to finish all deals?</span>
+<span class="plus">+</span>
+</div>
+
+<div class="faq-item">
+<span>What kind of deals are available?</span>
+<span class="plus">+</span>
+</div>
+
+<div class="faq-item">
+<span>Do I need to pay anything?</span>
+<span class="plus">+</span>
+</div>
+
+</div>
+
+<div class="footer">
+This program is not sponsored or endorsed by TJ Maxx. Only available to users in the US, UK, AU, and CA.<br><br>
+
+<a href="#">Privacy Policy</a> |
+<a href="#">Terms & Conditions</a> |
+<a href="#">Contact Us</a>
+
+</div>
+
+</div>
+
+<script>
+function startTimer(duration, display) {
+    var timer = duration, minutes, seconds;
+    setInterval(function () {
+        minutes = parseInt(timer / 60, 10);
+        seconds = parseInt(timer % 60, 10);
+
+        minutes = minutes < 10 ? "0" + minutes : minutes;
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        display.textContent = minutes + ":" + seconds;
+
+        if (--timer < 0) {
+            timer = 0;
+        }
+    }, 1000);
+}
+
+window.onload = function () {
+    var fiveMinutes = 60 * 4 + 45,
+        display = document.querySelector('#timer');
+    startTimer(fiveMinutes, display);
+};
+</script>
+
+</body>
+</html>
